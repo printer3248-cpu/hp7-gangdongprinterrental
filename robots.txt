@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://gangdongprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:877ac06dce1558d263783cb73ef4bf960be544e9818a3786834e766a0ef7a22a:ANvGM16H7lreemQleAEgWQ==
